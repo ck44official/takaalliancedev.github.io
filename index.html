@@ -6,453 +6,442 @@
     <title>Taka Alliance - Best Online Casino Site Bangladesh 2026</title>
     <meta name="description" content="Taka Alliance is Bangladesh's best online casino guide. Trusted reviews, bKash & Nagad deposits, live casino, cricket betting & exclusive bonuses for BD players.">
     <meta name="keywords" content="best online casino site bangladesh, online casino bangladesh, bkash casino, trusted casino bangladesh, taka alliance">
-    <link rel="canonical" href="https://takacasino.github.io/">
+    <link rel="canonical" href="https://takaalliancedev.github.io/">
     <meta property="og:title" content="Taka Alliance - Best Online Casino Site Bangladesh 2026">
     <meta property="og:description" content="Bangladesh's best online casino guide. Trusted reviews, bKash & Nagad deposits, live casino & exclusive bonuses.">
-    <meta property="og:url" content="https://takacasino.github.io/">
     <meta property="og:type" content="website">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Taka Alliance - Best Online Casino Site Bangladesh 2026">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Bebas+Neue&display=swap" rel="stylesheet">
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
-        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
-
         :root {
             --gold: #f59e0b;
             --gold-light: #fbbf24;
-            --dark: #0a0e1a;
-            --dark-card: rgba(255,255,255,0.05);
-            --dark-border: rgba(255,255,255,0.08);
+            --gold-dark: #b45309;
+            --dark: #07080f;
+            --dark2: #0c0e1a;
+            --dark3: #111428;
             --text: #e2e8f0;
-            --text-muted: #94a3b8;
+            --text-muted: #8892a8;
             --green: #10b981;
-            --red: #ef4444;
+            --purple: #7c3aed;
         }
-
         html { scroll-behavior: smooth; }
         body {
-            font-family: 'Inter', system-ui, sans-serif;
+            font-family: 'Inter', sans-serif;
             background: var(--dark);
             color: var(--text);
             overflow-x: hidden;
+            line-height: 1.8;
         }
 
-        /* Animated BG */
-        .bg-glow {
+        /* AMBIENT GLOW */
+        .glow-1, .glow-2, .glow-3 {
             position: fixed;
-            top: -50%;
-            left: -50%;
-            width: 200%;
-            height: 200%;
-            background: radial-gradient(circle at 30% 40%, rgba(245,158,11,0.06) 0%, transparent 50%),
-                        radial-gradient(circle at 70% 60%, rgba(16,185,129,0.04) 0%, transparent 50%);
-            animation: bgShift 15s ease-in-out infinite alternate;
-            z-index: 0;
+            border-radius: 50%;
+            filter: blur(120px);
             pointer-events: none;
+            z-index: 0;
         }
-        @keyframes bgShift {
-            0% { transform: translate(0, 0); }
-            100% { transform: translate(-5%, -3%); }
+        .glow-1 {
+            width: 600px; height: 600px;
+            background: rgba(245,158,11,0.07);
+            top: -200px; left: -100px;
+            animation: float1 20s ease-in-out infinite alternate;
         }
+        .glow-2 {
+            width: 500px; height: 500px;
+            background: rgba(124,58,237,0.05);
+            bottom: -150px; right: -100px;
+            animation: float2 18s ease-in-out infinite alternate;
+        }
+        .glow-3 {
+            width: 400px; height: 400px;
+            background: rgba(16,185,129,0.04);
+            top: 50%; left: 50%;
+            animation: float3 22s ease-in-out infinite alternate;
+        }
+        @keyframes float1 { to { transform: translate(80px, 60px); } }
+        @keyframes float2 { to { transform: translate(-60px, -80px); } }
+        @keyframes float3 { to { transform: translate(-100px, 40px); } }
 
         /* NAV */
         nav {
-            position: fixed;
-            top: 0;
-            width: 100%;
-            z-index: 100;
-            padding: 16px 24px;
-            background: rgba(10,14,26,0.85);
-            backdrop-filter: blur(20px);
-            border-bottom: 1px solid var(--dark-border);
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
+            position: fixed; top: 0; width: 100%; z-index: 100;
+            padding: 18px 40px;
+            background: rgba(7,8,15,0.8);
+            backdrop-filter: blur(24px);
+            display: flex; justify-content: space-between; align-items: center;
         }
         .nav-logo {
-            font-size: 1.4rem;
-            font-weight: 800;
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 1.8rem;
+            letter-spacing: 3px;
             background: linear-gradient(135deg, var(--gold), var(--gold-light));
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
         }
-        .nav-links { display: flex; gap: 24px; list-style: none; }
-        .nav-links a {
+        .nav-link {
             color: var(--text-muted);
             text-decoration: none;
             font-size: 0.9rem;
             font-weight: 500;
-            transition: color 0.3s;
-        }
-        .nav-links a:hover { color: var(--gold); }
-        .nav-cta {
-            background: linear-gradient(135deg, var(--gold), #d97706);
+            padding: 10px 28px;
+            border-radius: 50px;
+            background: linear-gradient(135deg, var(--gold), var(--gold-dark));
             color: #000;
-            padding: 10px 24px;
-            border-radius: 8px;
-            text-decoration: none;
             font-weight: 700;
-            font-size: 0.9rem;
-            transition: transform 0.2s, box-shadow 0.3s;
+            transition: all 0.3s;
         }
-        .nav-cta:hover {
+        .nav-link:hover {
+            box-shadow: 0 0 30px rgba(245,158,11,0.4);
             transform: translateY(-2px);
-            box-shadow: 0 8px 25px rgba(245,158,11,0.3);
         }
+
+        /* CONTENT WRAPPER */
+        .content { position: relative; z-index: 1; }
 
         /* HERO */
         .hero {
-            position: relative;
             min-height: 100vh;
             display: flex;
             align-items: center;
-            justify-content: center;
-            text-align: center;
-            padding: 120px 24px 80px;
-            z-index: 1;
+            padding: 140px 40px 100px;
+            max-width: 1200px;
+            margin: 0 auto;
         }
-        .hero-badge {
+        .hero-left { flex: 1.2; }
+        .hero-right {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+        }
+        .hero-tag {
             display: inline-block;
-            padding: 6px 16px;
-            background: rgba(245,158,11,0.1);
-            border: 1px solid rgba(245,158,11,0.3);
-            border-radius: 50px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            letter-spacing: 3px;
+            text-transform: uppercase;
             color: var(--gold);
-            font-size: 0.85rem;
-            font-weight: 600;
-            margin-bottom: 24px;
-            animation: fadeInUp 0.8s ease;
+            margin-bottom: 20px;
+            opacity: 0;
+            animation: fadeIn 0.8s ease 0.2s forwards;
         }
         .hero h1 {
-            font-size: clamp(2.2rem, 6vw, 4rem);
-            font-weight: 900;
-            line-height: 1.1;
-            margin-bottom: 20px;
-            animation: fadeInUp 0.8s ease 0.1s both;
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: clamp(3.5rem, 8vw, 6rem);
+            line-height: 0.95;
+            letter-spacing: 2px;
+            margin-bottom: 24px;
+            opacity: 0;
+            animation: fadeIn 0.8s ease 0.3s forwards;
         }
-        .hero h1 .gold {
-            background: linear-gradient(135deg, var(--gold), var(--gold-light));
+        .hero h1 .glow-text {
+            background: linear-gradient(135deg, var(--gold), var(--gold-light), #fff, var(--gold));
+            background-size: 200% auto;
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
+            animation: shimmer 4s linear infinite;
         }
-        .hero p {
-            font-size: 1.15rem;
+        @keyframes shimmer {
+            to { background-position: 200% center; }
+        }
+        .hero-desc {
+            font-size: 1.1rem;
             color: var(--text-muted);
-            max-width: 600px;
-            margin: 0 auto 40px;
-            line-height: 1.7;
-            animation: fadeInUp 0.8s ease 0.2s both;
+            max-width: 480px;
+            margin-bottom: 40px;
+            opacity: 0;
+            animation: fadeIn 0.8s ease 0.4s forwards;
         }
-        .hero-buttons {
-            display: flex;
-            gap: 16px;
-            justify-content: center;
-            flex-wrap: wrap;
-            animation: fadeInUp 0.8s ease 0.3s both;
-        }
-        .btn-primary {
-            background: linear-gradient(135deg, var(--gold), #d97706);
+        .hero-cta {
+            display: inline-block;
+            padding: 18px 48px;
+            background: linear-gradient(135deg, var(--gold), var(--gold-dark));
             color: #000;
-            padding: 16px 40px;
-            border-radius: 12px;
             text-decoration: none;
-            font-weight: 700;
-            font-size: 1.05rem;
+            font-weight: 800;
+            font-size: 1rem;
+            letter-spacing: 1px;
+            border-radius: 50px;
             transition: all 0.3s;
-            box-shadow: 0 4px 20px rgba(245,158,11,0.2);
+            box-shadow: 0 4px 30px rgba(245,158,11,0.3);
+            opacity: 0;
+            animation: fadeIn 0.8s ease 0.5s forwards;
         }
-        .btn-primary:hover {
-            transform: translateY(-3px);
-            box-shadow: 0 8px 30px rgba(245,158,11,0.4);
+        .hero-cta:hover {
+            transform: translateY(-3px) scale(1.02);
+            box-shadow: 0 8px 40px rgba(245,158,11,0.5);
         }
-        .btn-secondary {
-            background: var(--dark-card);
-            border: 1px solid var(--dark-border);
-            color: var(--text);
-            padding: 16px 40px;
-            border-radius: 12px;
-            text-decoration: none;
-            font-weight: 600;
-            font-size: 1.05rem;
-            transition: all 0.3s;
+        /* Floating casino element */
+        .float-element {
+            width: 280px; height: 280px;
+            background: radial-gradient(circle, rgba(245,158,11,0.15) 0%, transparent 70%);
+            border-radius: 50%;
+            position: relative;
+            animation: floatSpin 8s ease-in-out infinite;
         }
-        .btn-secondary:hover {
-            background: rgba(255,255,255,0.1);
-            transform: translateY(-3px);
+        .float-element::before {
+            content: '♠ ♥ ♦ ♣';
+            position: absolute;
+            top: 50%; left: 50%;
+            transform: translate(-50%, -50%);
+            font-size: 3rem;
+            letter-spacing: 12px;
+            opacity: 0.6;
+        }
+        @keyframes floatSpin {
+            0%, 100% { transform: translateY(0) rotate(0deg); }
+            50% { transform: translateY(-20px) rotate(5deg); }
         }
 
-        /* TRUST BAR */
-        .trust-bar {
-            display: flex;
-            justify-content: center;
-            gap: 40px;
-            flex-wrap: wrap;
-            padding: 40px 24px;
-            border-top: 1px solid var(--dark-border);
-            border-bottom: 1px solid var(--dark-border);
-            z-index: 1;
+        /* WAVE DIVIDER */
+        .wave-divider {
+            width: 100%;
+            overflow: hidden;
+            line-height: 0;
+        }
+        .wave-divider svg {
+            display: block;
+            width: 100%;
+            height: 80px;
+        }
+
+        /* ARTICLE SECTIONS - NO BOXES */
+        .article-section {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 80px 40px;
+        }
+        .article-section h2 {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: clamp(2rem, 5vw, 3.2rem);
+            letter-spacing: 2px;
+            margin-bottom: 24px;
             position: relative;
         }
-        .trust-item {
-            text-align: center;
+        .article-section h2::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 3px;
+            background: linear-gradient(90deg, var(--gold), transparent);
+            margin-top: 12px;
         }
-        .trust-item .num {
-            font-size: 1.8rem;
-            font-weight: 800;
+        .article-section h3 {
+            font-size: 1.3rem;
+            font-weight: 700;
+            margin: 32px 0 12px;
+            color: var(--gold-light);
+        }
+        .article-section p {
+            color: var(--text-muted);
+            font-size: 1.05rem;
+            margin-bottom: 20px;
+            line-height: 1.9;
+        }
+        .article-section a {
             color: var(--gold);
+            text-decoration: none;
+            border-bottom: 1px solid rgba(245,158,11,0.3);
+            transition: border-color 0.3s;
         }
-        .trust-item .label {
-            font-size: 0.85rem;
-            color: var(--text-muted);
-            margin-top: 4px;
-        }
-
-        /* SECTIONS */
-        section {
-            position: relative;
-            z-index: 1;
-            padding: 80px 24px;
-            max-width: 1100px;
-            margin: 0 auto;
-        }
-        .section-title {
-            text-align: center;
-            margin-bottom: 50px;
-        }
-        .section-title h2 {
-            font-size: clamp(1.8rem, 4vw, 2.5rem);
-            font-weight: 800;
-            margin-bottom: 12px;
-        }
-        .section-title p {
-            color: var(--text-muted);
-            font-size: 1.05rem;
-            max-width: 550px;
-            margin: 0 auto;
+        .article-section a:hover {
+            border-bottom-color: var(--gold);
         }
 
-        /* FEATURES */
-        .features-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 24px;
-        }
-        .feature-card {
-            background: var(--dark-card);
-            border: 1px solid var(--dark-border);
-            border-radius: 16px;
-            padding: 32px;
-            transition: all 0.3s;
-        }
-        .feature-card:hover {
-            border-color: rgba(245,158,11,0.3);
-            transform: translateY(-4px);
-            box-shadow: 0 12px 40px rgba(0,0,0,0.3);
-        }
-        .feature-icon {
-            width: 48px;
-            height: 48px;
-            background: rgba(245,158,11,0.1);
-            border-radius: 12px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 1.5rem;
-            margin-bottom: 16px;
-        }
-        .feature-card h3 {
-            font-size: 1.15rem;
-            font-weight: 700;
-            margin-bottom: 8px;
-        }
-        .feature-card p {
-            color: var(--text-muted);
-            font-size: 0.95rem;
-            line-height: 1.6;
-        }
-
-        /* GAMES */
-        .games-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-            gap: 20px;
-        }
-        .game-card {
-            background: linear-gradient(135deg, rgba(245,158,11,0.08), rgba(16,185,129,0.05));
-            border: 1px solid var(--dark-border);
-            border-radius: 16px;
-            padding: 32px 24px;
-            text-align: center;
-            transition: all 0.3s;
-        }
-        .game-card:hover {
-            border-color: rgba(245,158,11,0.4);
-            transform: translateY(-6px);
-            box-shadow: 0 16px 50px rgba(0,0,0,0.4);
-        }
-        .game-emoji {
-            font-size: 2.5rem;
-            margin-bottom: 16px;
-        }
-        .game-card h3 {
-            font-size: 1.1rem;
-            font-weight: 700;
-            margin-bottom: 6px;
-        }
-        .game-card p {
-            font-size: 0.85rem;
-            color: var(--text-muted);
-        }
-
-        /* PAYMENTS */
-        .payments-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-            gap: 20px;
-        }
-        .payment-card {
-            background: var(--dark-card);
-            border: 1px solid var(--dark-border);
-            border-radius: 12px;
-            padding: 24px;
-            text-align: center;
-            transition: all 0.3s;
-        }
-        .payment-card:hover {
-            border-color: var(--green);
-        }
-        .payment-card .name {
-            font-weight: 700;
-            font-size: 1.1rem;
-            margin-bottom: 4px;
-        }
-        .payment-card .speed {
-            color: var(--green);
-            font-size: 0.85rem;
-            font-weight: 600;
-        }
-
-        /* BONUS */
-        .bonus-section {
-            background: linear-gradient(135deg, rgba(245,158,11,0.1), rgba(245,158,11,0.02));
-            border: 1px solid rgba(245,158,11,0.2);
-            border-radius: 24px;
+        /* HIGHLIGHT STRIP */
+        .highlight-strip {
+            background: linear-gradient(135deg, var(--dark2), var(--dark3));
             padding: 60px 40px;
-            text-align: center;
-            max-width: 800px;
-            margin: 0 auto;
-        }
-        .bonus-amount {
-            font-size: clamp(2.5rem, 6vw, 3.5rem);
-            font-weight: 900;
-            background: linear-gradient(135deg, var(--gold), var(--gold-light));
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            margin-bottom: 12px;
-        }
-        .bonus-section p {
-            color: var(--text-muted);
-            font-size: 1.1rem;
-            margin-bottom: 30px;
-        }
-
-        /* FAQ */
-        .faq-item {
-            background: var(--dark-card);
-            border: 1px solid var(--dark-border);
-            border-radius: 12px;
-            margin-bottom: 12px;
+            position: relative;
             overflow: hidden;
         }
-        .faq-q {
-            padding: 20px 24px;
-            font-weight: 600;
-            cursor: pointer;
+        .highlight-strip::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, var(--gold), transparent);
+        }
+        .highlight-strip::after {
+            content: '';
+            position: absolute;
+            bottom: 0; left: 0; right: 0;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, var(--gold), transparent);
+        }
+        .highlight-inner {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        .stats-row {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            gap: 32px;
+            text-align: center;
+        }
+        .stat-item .stat-num {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 3rem;
+            color: var(--gold);
+            letter-spacing: 2px;
+        }
+        .stat-item .stat-label {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        /* DIAGONAL SECTION */
+        .diagonal-section {
+            background: var(--dark2);
+            clip-path: polygon(0 40px, 100% 0, 100% calc(100% - 40px), 0 100%);
+            padding: 100px 40px;
+        }
+        .diagonal-inner {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        /* GAME SHOWCASE - asymmetric */
+        .games-showcase {
+            display: grid;
+            grid-template-columns: 1.5fr 1fr;
+            gap: 40px;
+            margin: 40px 0;
+            align-items: start;
+        }
+        .game-featured {
+            font-size: 1.05rem;
+            color: var(--text-muted);
+            line-height: 1.9;
+        }
+        .game-list {
+            list-style: none;
+        }
+        .game-list li {
+            padding: 14px 0;
+            border-bottom: 1px solid rgba(255,255,255,0.05);
             display: flex;
             justify-content: space-between;
             align-items: center;
-            transition: color 0.3s;
-        }
-        .faq-q:hover { color: var(--gold); }
-        .faq-a {
-            padding: 0 24px 20px;
             color: var(--text-muted);
-            line-height: 1.7;
-            display: none;
+            font-size: 0.95rem;
         }
-        .faq-item.active .faq-a { display: block; }
-        .faq-item.active .faq-q .arrow { transform: rotate(180deg); }
-        .arrow { transition: transform 0.3s; }
+        .game-list li span {
+            color: var(--gold);
+            font-weight: 600;
+            font-size: 0.8rem;
+        }
 
-        /* CTA */
-        .cta-section {
+        /* PAYMENT FLOW */
+        .payment-flow {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 16px;
+            flex-wrap: wrap;
+            margin: 40px 0;
+        }
+        .payment-name {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--text);
+            padding: 12px 24px;
+            background: rgba(255,255,255,0.03);
+            border-radius: 50px;
+        }
+        .payment-arrow {
+            color: var(--gold);
+            font-size: 1.2rem;
+        }
+
+        /* CTA SECTION */
+        .final-cta {
             text-align: center;
-            padding: 100px 24px;
+            padding: 120px 40px;
+            position: relative;
         }
-        .cta-section h2 {
-            font-size: clamp(2rem, 5vw, 3rem);
-            font-weight: 900;
-            margin-bottom: 16px;
+        .final-cta h2 {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: clamp(2.5rem, 6vw, 4rem);
+            letter-spacing: 3px;
+            margin-bottom: 20px;
         }
-        .cta-section p {
+        .final-cta p {
             color: var(--text-muted);
             font-size: 1.1rem;
-            margin-bottom: 40px;
+            max-width: 500px;
+            margin: 0 auto 40px;
+        }
+        .final-cta-btn {
+            display: inline-block;
+            padding: 20px 60px;
+            background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+            color: #000;
+            text-decoration: none;
+            font-weight: 800;
+            font-size: 1.1rem;
+            border-radius: 50px;
+            letter-spacing: 1px;
+            transition: all 0.3s;
+            box-shadow: 0 0 40px rgba(245,158,11,0.2);
+        }
+        .final-cta-btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 60px rgba(245,158,11,0.4);
         }
 
         /* FOOTER */
         footer {
-            border-top: 1px solid var(--dark-border);
-            padding: 40px 24px;
+            padding: 40px;
             text-align: center;
-            position: relative;
-            z-index: 1;
-        }
-        footer p {
-            color: var(--text-muted);
             font-size: 0.85rem;
-            margin-bottom: 8px;
+            color: var(--text-muted);
         }
-        footer a {
-            color: var(--gold);
-            text-decoration: none;
-        }
+        footer a { color: var(--gold); text-decoration: none; }
         .footer-warning {
-            color: var(--red);
-            font-size: 0.8rem;
-            margin-top: 16px;
-            padding: 12px;
-            border: 1px solid rgba(239,68,68,0.2);
-            border-radius: 8px;
-            max-width: 600px;
+            color: #ef4444;
+            font-size: 0.75rem;
+            margin-top: 20px;
+            max-width: 500px;
             margin-left: auto;
             margin-right: auto;
         }
 
         /* ANIMATIONS */
-        @keyframes fadeInUp {
-            from { opacity: 0; transform: translateY(30px); }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
             to { opacity: 1; transform: translateY(0); }
         }
-        .fade-in {
+        .reveal {
             opacity: 0;
             transform: translateY(30px);
-            transition: all 0.6s ease;
+            transition: all 0.7s cubic-bezier(0.16, 1, 0.3, 1);
         }
-        .fade-in.visible {
+        .reveal.visible {
             opacity: 1;
             transform: translateY(0);
         }
 
         /* MOBILE */
         @media (max-width: 768px) {
-            .nav-links { display: none; }
-            .trust-bar { gap: 24px; }
-            .trust-item .num { font-size: 1.4rem; }
-            .bonus-section { padding: 40px 24px; }
-            .features-grid { grid-template-columns: 1fr; }
-            .games-grid { grid-template-columns: repeat(2, 1fr); }
-            .payments-grid { grid-template-columns: repeat(2, 1fr); }
+            nav { padding: 14px 20px; }
+            .nav-logo { font-size: 1.4rem; }
+            .hero { flex-direction: column; padding: 120px 24px 60px; }
+            .hero-right { display: none; }
+            .article-section { padding: 60px 24px; }
+            .games-showcase { grid-template-columns: 1fr; }
+            .diagonal-section { clip-path: polygon(0 20px, 100% 0, 100% calc(100% - 20px), 0 100%); padding: 80px 24px; }
+            .stats-row { gap: 24px; }
+            .stat-item .stat-num { font-size: 2.2rem; }
+            .highlight-strip { padding: 40px 24px; }
+            .final-cta { padding: 80px 24px; }
         }
     </style>
     <script type="application/ld+json">
@@ -473,227 +462,169 @@
     </script>
 </head>
 <body>
-    <div class="bg-glow"></div>
+    <div class="glow-1"></div>
+    <div class="glow-2"></div>
+    <div class="glow-3"></div>
 
     <nav>
         <div class="nav-logo">TAKA ALLIANCE</div>
-        <ul class="nav-links">
-            <li><a href="#features">Features</a></li>
-            <li><a href="#games">Games</a></li>
-            <li><a href="#payments">Payments</a></li>
-            <li><a href="#faq">FAQ</a></li>
-        </ul>
-        <a href="https://takaalliance.co.uk" class="nav-cta">Visit Site</a>
+        <a href="https://takaalliance.co.uk" class="nav-link">Visit Site</a>
     </nav>
 
-    <section class="hero">
-        <div>
-            <div class="hero-badge">Trusted by Bangladesh Players</div>
-            <h1>Best <span class="gold">Online Casino</span><br>Site Bangladesh 2026</h1>
-            <p>Your complete guide to safe, trusted online casino platforms. Compare top-rated sites with bKash, Nagad & USDT deposits.</p>
-            <div class="hero-buttons">
-                <a href="https://takaalliance.co.uk" class="btn-primary">Explore Casinos</a>
-                <a href="#games" class="btn-secondary">View Games</a>
+    <div class="content">
+
+        <!-- HERO -->
+        <section class="hero">
+            <div class="hero-left">
+                <div class="hero-tag">Trusted by Bangladesh Players Since 2025</div>
+                <h1><span class="glow-text">BEST ONLINE<br>CASINO SITE</span><br>BANGLADESH 2026</h1>
+                <p class="hero-desc">Your ultimate guide to finding safe, licensed, and rewarding online casino platforms — built specifically for players in Bangladesh.</p>
+                <a href="https://takaalliance.co.uk" class="hero-cta">EXPLORE TOP CASINOS</a>
+            </div>
+            <div class="hero-right">
+                <div class="float-element"></div>
+            </div>
+        </section>
+
+        <!-- STATS -->
+        <div class="highlight-strip">
+            <div class="stats-row">
+                <div class="stat-item reveal">
+                    <div class="stat-num">19+</div>
+                    <div class="stat-label">Verified Platforms</div>
+                </div>
+                <div class="stat-item reveal">
+                    <div class="stat-num">4.8/5</div>
+                    <div class="stat-label">Average Rating</div>
+                </div>
+                <div class="stat-item reveal">
+                    <div class="stat-num">5 Min</div>
+                    <div class="stat-label">Avg Withdrawal</div>
+                </div>
+                <div class="stat-item reveal">
+                    <div class="stat-num">24/7</div>
+                    <div class="stat-label">Player Support</div>
+                </div>
             </div>
         </div>
-    </section>
 
-    <div class="trust-bar">
-        <div class="trust-item">
-            <div class="num">19+</div>
-            <div class="label">Verified Platforms</div>
+        <!-- WAVE -->
+        <div class="wave-divider">
+            <svg viewBox="0 0 1440 80" preserveAspectRatio="none">
+                <path fill="#0c0e1a" d="M0,40 C360,80 720,0 1440,40 L1440,80 L0,80 Z"></path>
+            </svg>
         </div>
-        <div class="trust-item">
-            <div class="num">24/7</div>
-            <div class="label">Support Available</div>
+
+        <!-- ARTICLE: INTRO -->
+        <section class="article-section reveal">
+            <h2>Why Bangladesh Players Choose Taka Alliance</h2>
+            <p>The online casino landscape in Bangladesh has grown tremendously. With hundreds of platforms competing for attention, finding one that is genuinely safe, fair, and rewarding has become a challenge. That is exactly why <a href="https://takaalliance.co.uk">Taka Alliance</a> exists — to cut through the noise and deliver only <a href="https://takaalliance.co.uk/trusted/">trusted casino reviews</a> backed by real testing.</p>
+            <p>Our editorial team evaluates every platform against strict criteria: valid gambling licenses, withdrawal speed, game fairness, and — critically — support for local Bangladesh payment methods. We understand that international credit cards are not the norm here. That is why every casino we recommend supports <a href="https://takaalliance.co.uk/bkash/">bKash casino deposits</a>, <a href="https://takaalliance.co.uk/nagad/">Nagad payments</a>, or cryptocurrency options.</p>
+        </section>
+
+        <!-- DIAGONAL: GAMES -->
+        <div class="diagonal-section">
+            <div class="diagonal-inner reveal">
+                <h2>Games That Bangladesh Players Love</h2>
+                <div class="games-showcase">
+                    <div class="game-featured">
+                        <p>From high-energy <a href="https://takaalliance.co.uk/live-casino/">live dealer games</a> streamed in real-time to classic slots with massive jackpot potential, the variety available to Bangladesh players in 2026 is staggering. Cricket fans can enjoy dedicated <a href="https://takaalliance.co.uk/sports/">sports betting in Bangladesh</a> covering IPL, BPL, and every international fixture.</p>
+                        <p>Our <a href="https://takaalliance.co.uk/games/">casino games guide</a> helps you navigate thousands of titles and find the ones with the highest RTP, best volatility for your bankroll, and most entertaining gameplay.</p>
+                    </div>
+                    <div>
+                        <ul class="game-list">
+                            <li>Live Baccarat & Blackjack <span>POPULAR</span></li>
+                            <li>Pragmatic Play Slots <span>1000+</span></li>
+                            <li>Cricket & Football Betting <span>LIVE</span></li>
+                            <li>Aviator & Crash Games <span>TRENDING</span></li>
+                            <li>Fishing & Arcade Games <span>FUN</span></li>
+                            <li>Sicbo & Roulette <span>CLASSIC</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
         </div>
-        <div class="trust-item">
-            <div class="num">5 Min</div>
-            <div class="label">Fast Withdrawals</div>
+
+        <!-- ARTICLE: PAYMENTS -->
+        <section class="article-section reveal">
+            <h2>Payments Made for Bangladesh</h2>
+            <p>We know that payment accessibility is the single biggest barrier for Bangladesh casino players. That is why our <a href="https://takaalliance.co.uk/fast-deposit/">fast deposit casino guide</a> focuses exclusively on platforms that make depositing and withdrawing effortless through local methods.</p>
+
+            <div class="payment-flow">
+                <div class="payment-name">bKash</div>
+                <div class="payment-arrow">→</div>
+                <div class="payment-name">Nagad</div>
+                <div class="payment-arrow">→</div>
+                <div class="payment-name">Rocket</div>
+                <div class="payment-arrow">→</div>
+                <div class="payment-name">USDT</div>
+            </div>
+
+            <p>Whether you prefer the familiarity of bKash, the speed of Nagad, the reliability of <a href="https://takaalliance.co.uk/rocket/">Rocket payments</a>, or the privacy of <a href="https://takaalliance.co.uk/crypto/">crypto casino deposits</a> via USDT — we have tested and verified every option so you don't have to.</p>
+        </section>
+
+        <!-- HIGHLIGHT: BONUS -->
+        <div class="highlight-strip">
+            <div class="highlight-inner reveal" style="text-align:center;">
+                <div style="font-family:'Bebas Neue',sans-serif; font-size:clamp(2rem,5vw,3.5rem); letter-spacing:3px; background:linear-gradient(135deg,var(--gold),var(--gold-light)); -webkit-background-clip:text; -webkit-text-fill-color:transparent; margin-bottom:12px;">UP TO 25,000 BDT WELCOME BONUS</div>
+                <p style="color:var(--text-muted); font-size:1.05rem; max-width:550px; margin:0 auto 30px;">New players can claim exclusive welcome bonuses at our <a href="https://takaalliance.co.uk/top-10/" style="color:var(--gold); text-decoration:none; border-bottom:1px solid rgba(245,158,11,0.3);">top rated casino platforms</a>. Start playing with extra funds, free spins, and cashback offers today.</p>
+                <a href="https://takaalliance.co.uk" style="display:inline-block; padding:16px 48px; background:linear-gradient(135deg,var(--gold),var(--gold-dark)); color:#000; text-decoration:none; font-weight:800; border-radius:50px; letter-spacing:1px; transition:all 0.3s; box-shadow:0 0 30px rgba(245,158,11,0.2);">CLAIM YOUR BONUS</a>
+            </div>
         </div>
-        <div class="trust-item">
-            <div class="num">100%</div>
-            <div class="label">Secure & Licensed</div>
+
+        <!-- ARTICLE: HOW WE REVIEW -->
+        <section class="article-section reveal">
+            <h2>How We Review and Rate Casinos</h2>
+            <p>Transparency is at the core of everything we do at <a href="https://takaalliance.co.uk/about/">Taka Alliance</a>. Every platform featured on our site goes through a rigorous evaluation process that takes a minimum of two weeks per casino.</p>
+
+            <h3>Licensing & Security</h3>
+            <p>We verify gambling licenses from recognized authorities including Curacao, Malta Gaming Authority, and the UK Gambling Commission. We check SSL encryption, data protection policies, and responsible gambling tools.</p>
+
+            <h3>Withdrawal Speed Testing</h3>
+            <p>We make real deposits and withdrawals using bKash, Nagad, and USDT to measure actual processing times. Only <a href="https://takaalliance.co.uk/best-payout/">fast withdrawal casinos</a> that consistently pay within 30 minutes earn our recommendation.</p>
+
+            <h3>Game Fairness</h3>
+            <p>We look for certifications from independent auditors like eCOGRA and iTech Labs, and we verify that RNG (Random Number Generator) systems are properly certified and regularly tested.</p>
+
+            <h3>Bangladesh-Specific Testing</h3>
+            <p>Does the casino offer Bangla language support? Is their customer service available during Bangladesh hours? Do they celebrate local festivals with special promotions? These details matter, and they are what set our <a href="https://takaalliance.co.uk/reviews/">casino reviews</a> apart from generic international guides.</p>
+        </section>
+
+        <!-- DIAGONAL: NEW CASINOS -->
+        <div class="diagonal-section">
+            <div class="diagonal-inner reveal">
+                <h2>Stay Ahead with New Casino Launches</h2>
+                <p style="color:var(--text-muted); font-size:1.05rem; line-height:1.9; margin-bottom:20px;">The Bangladesh online casino market is evolving rapidly. New platforms launch every month, and many come with aggressive welcome offers designed to attract early adopters. Our <a href="https://takaalliance.co.uk/new-casino/" style="color:var(--gold); text-decoration:none; border-bottom:1px solid rgba(245,158,11,0.3);">new casino sites 2026</a> page is updated weekly so you never miss an opportunity.</p>
+                <p style="color:var(--text-muted); font-size:1.05rem; line-height:1.9; margin-bottom:20px;">For players who prefer gaming on the go, our <a href="https://takaalliance.co.uk/mobile/" style="color:var(--gold); text-decoration:none; border-bottom:1px solid rgba(245,158,11,0.3);">mobile casino guide</a> covers the best apps and mobile-optimized sites that run flawlessly on budget Android devices — because we know not everyone has the latest flagship phone.</p>
+                <p style="color:var(--text-muted); font-size:1.05rem; line-height:1.9;">Stay informed with our <a href="https://takaalliance.co.uk/news/" style="color:var(--gold); text-decoration:none; border-bottom:1px solid rgba(245,158,11,0.3);">latest casino news and guides</a> covering regulatory changes, industry trends, and exclusive bonus drops for Bangladesh players.</p>
+            </div>
         </div>
+
+        <!-- FINAL CTA -->
+        <section class="final-cta reveal">
+            <h2>FIND YOUR PERFECT<br><span style="background:linear-gradient(135deg,var(--gold),var(--gold-light)); -webkit-background-clip:text; -webkit-text-fill-color:transparent;">CASINO TODAY</span></h2>
+            <p>Join thousands of Bangladesh players who trust Taka Alliance for honest, expert casino recommendations.</p>
+            <a href="https://takaalliance.co.uk/online-casinos/" class="final-cta-btn">BROWSE ALL CASINOS</a>
+        </section>
+
+        <!-- FOOTER -->
+        <footer>
+            <p>&copy; 2026 <a href="https://takaalliance.co.uk">Taka Alliance</a> — <a href="https://takaalliance.co.uk/about/">About Us</a></p>
+            <p>Best Online Casino Site Bangladesh — Trusted Reviews & Expert Guides</p>
+            <div class="footer-warning">
+                18+ Only. Gambling involves risk. Play responsibly. Never bet more than you can afford to lose.
+            </div>
+        </footer>
+
     </div>
 
-    <section id="features">
-        <div class="section-title">
-            <h2>Why Players Trust Taka Alliance</h2>
-            <p>Everything Bangladesh players need for a safe and rewarding casino experience</p>
-        </div>
-        <div class="features-grid">
-            <div class="feature-card fade-in">
-                <div class="feature-icon">&#128179;</div>
-                <h3>bKash & Nagad Deposits</h3>
-                <p>Deposit instantly using Bangladesh's most popular mobile payment methods. No international cards needed.</p>
-            </div>
-            <div class="feature-card fade-in">
-                <div class="feature-icon">&#128274;</div>
-                <h3>Licensed & Verified</h3>
-                <p>Every platform is checked for valid gambling licenses, SSL encryption, and fair gaming certification.</p>
-            </div>
-            <div class="feature-card fade-in">
-                <div class="feature-icon">&#9889;</div>
-                <h3>Fast Withdrawals</h3>
-                <p>Get your winnings in minutes, not days. We only recommend casinos with proven fast payout records.</p>
-            </div>
-            <div class="feature-card fade-in">
-                <div class="feature-icon">&#127942;</div>
-                <h3>Exclusive Bonuses</h3>
-                <p>Access welcome bonuses, free spins, and cashback offers negotiated exclusively for our readers.</p>
-            </div>
-            <div class="feature-card fade-in">
-                <div class="feature-icon">&#127911;</div>
-                <h3>24/7 BD Support</h3>
-                <p>Platforms with dedicated Bangladesh support teams available around the clock via live chat.</p>
-            </div>
-            <div class="feature-card fade-in">
-                <div class="feature-icon">&#128241;</div>
-                <h3>Mobile Optimized</h3>
-                <p>Play anywhere on your smartphone. All recommended casinos work perfectly on Android and iOS.</p>
-            </div>
-        </div>
-    </section>
-
-    <section id="games">
-        <div class="section-title">
-            <h2>Popular Casino Games</h2>
-            <p>From live dealers to cricket betting — find your perfect game</p>
-        </div>
-        <div class="games-grid">
-            <div class="game-card fade-in">
-                <div class="game-emoji">&#127920;</div>
-                <h3>Live Casino</h3>
-                <p>Real dealers, real-time action</p>
-            </div>
-            <div class="game-card fade-in">
-                <div class="game-emoji">&#127921;</div>
-                <h3>Slots</h3>
-                <p>1000+ slot games available</p>
-            </div>
-            <div class="game-card fade-in">
-                <div class="game-emoji">&#127951;</div>
-                <h3>Cricket Betting</h3>
-                <p>IPL, BPL & international</p>
-            </div>
-            <div class="game-card fade-in">
-                <div class="game-emoji">&#9917;</div>
-                <h3>Sports</h3>
-                <p>Football, basketball & more</p>
-            </div>
-            <div class="game-card fade-in">
-                <div class="game-emoji">&#127183;</div>
-                <h3>Blackjack</h3>
-                <p>Classic card game strategy</p>
-            </div>
-            <div class="game-card fade-in">
-                <div class="game-emoji">&#127922;</div>
-                <h3>Roulette</h3>
-                <p>European & Lightning</p>
-            </div>
-            <div class="game-card fade-in">
-                <div class="game-emoji">&#128640;</div>
-                <h3>Crash Games</h3>
-                <p>Aviator & JetX</p>
-            </div>
-            <div class="game-card fade-in">
-                <div class="game-emoji">&#127907;</div>
-                <h3>Fishing</h3>
-                <p>Fun arcade-style gaming</p>
-            </div>
-        </div>
-    </section>
-
-    <section>
-        <div class="bonus-section fade-in">
-            <div class="bonus-amount">Up to 25,000 BDT</div>
-            <h2>Welcome Bonus Available</h2>
-            <p>New players can claim exclusive welcome bonuses at our top-rated casino platforms. Start playing with extra funds today.</p>
-            <a href="https://takaalliance.co.uk" class="btn-primary">Claim Your Bonus</a>
-        </div>
-    </section>
-
-    <section id="payments">
-        <div class="section-title">
-            <h2>Bangladesh Payment Methods</h2>
-            <p>Deposit and withdraw using the methods you already trust</p>
-        </div>
-        <div class="payments-grid">
-            <div class="payment-card fade-in">
-                <div class="name">bKash</div>
-                <div class="speed">Instant Deposit</div>
-            </div>
-            <div class="payment-card fade-in">
-                <div class="name">Nagad</div>
-                <div class="speed">Instant Deposit</div>
-            </div>
-            <div class="payment-card fade-in">
-                <div class="name">Rocket</div>
-                <div class="speed">Instant Deposit</div>
-            </div>
-            <div class="payment-card fade-in">
-                <div class="name">USDT</div>
-                <div class="speed">Fast & Anonymous</div>
-            </div>
-        </div>
-    </section>
-
-    <section id="faq">
-        <div class="section-title">
-            <h2>Frequently Asked Questions</h2>
-            <p>Quick answers for Bangladesh casino players</p>
-        </div>
-        <div class="faq-item">
-            <div class="faq-q">Is online casino legal in Bangladesh? <span class="arrow">&#9660;</span></div>
-            <div class="faq-a">While local laws vary, many international online casino platforms accept Bangladesh players. We recommend using platforms with valid international gambling licenses for the safest experience.</div>
-        </div>
-        <div class="faq-item">
-            <div class="faq-q">Can I deposit with bKash? <span class="arrow">&#9660;</span></div>
-            <div class="faq-a">Yes! Many of our recommended casinos accept bKash deposits. The process is instant and straightforward. Check our detailed bKash casino guide for step-by-step instructions.</div>
-        </div>
-        <div class="faq-item">
-            <div class="faq-q">How fast are withdrawals? <span class="arrow">&#9660;</span></div>
-            <div class="faq-a">Most withdrawals to bKash and Nagad are processed within 5-30 minutes. USDT withdrawals are typically even faster. We only recommend casinos with proven fast payout records.</div>
-        </div>
-        <div class="faq-item">
-            <div class="faq-q">How does Taka Alliance choose which casinos to recommend? <span class="arrow">&#9660;</span></div>
-            <div class="faq-a">Our team tests every platform for licensing, game fairness, withdrawal speed, customer support, and Bangladesh payment method availability. Only platforms that pass all criteria earn our recommendation.</div>
-        </div>
-    </section>
-
-    <section class="cta-section">
-        <h2>Ready to Find Your <span class="gold">Perfect Casino</span>?</h2>
-        <p>Join thousands of Bangladesh players who trust Taka Alliance for honest casino recommendations.</p>
-        <a href="https://takaalliance.co.uk" class="btn-primary">Visit Taka Alliance</a>
-    </section>
-
-    <footer>
-        <p>&copy; 2026 <a href="https://takaalliance.co.uk">Taka Alliance</a>. All rights reserved.</p>
-        <p>Best Online Casino Site Bangladesh - Trusted Reviews & Guides</p>
-        <div class="footer-warning">
-            18+ Only. Gambling involves risk. Play responsibly. If you have a gambling problem, seek help immediately.
-        </div>
-    </footer>
-
     <script>
-        // FAQ Toggle
-        document.querySelectorAll('.faq-q').forEach(q => {
-            q.addEventListener('click', () => {
-                q.parentElement.classList.toggle('active');
-            });
-        });
-
-        // Scroll animations
         const observer = new IntersectionObserver((entries) => {
             entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add('visible');
-                }
+                if (entry.isIntersecting) entry.target.classList.add('visible');
             });
         }, { threshold: 0.1 });
-
-        document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
     </script>
 </body>
 </html>
